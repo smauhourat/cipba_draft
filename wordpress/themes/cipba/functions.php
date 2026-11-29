@@ -11,7 +11,7 @@
 /**
  * Define Constants
  */
-define( 'CHILD_THEME_CIPBA_VERSION', '1.0.78' );
+define( 'CHILD_THEME_CIPBA_VERSION', '1.0.79' );
 
 /**
  * Enqueue styles
